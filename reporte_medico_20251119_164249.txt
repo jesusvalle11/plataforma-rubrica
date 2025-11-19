@@ -1,0 +1,22 @@
+REPORTE MÉDICO DE EMERGENCIA
+
+DESCRIPCIÓN DEL CASO:
+eh paciente tiene una fractura en el pie
+
+FECHA Y HORA: 19/11/2025 16:42:41
+PARAMÉDICO: Sistema de Voz Automatizado
+UBICACIÓN: Por determinar
+
+SIGNOS VITALES REPORTADOS:
+- Estado de conciencia: Por evaluar
+- Respiración: Por evaluar
+- Pulso: Por evaluar
+- Presión arterial: Por evaluar
+
+OBSERVACIONES:
+Paciente requiere evaluación médica inmediata. Reporte generado automáticamente por sistema de voz.
+
+RECOMENDACIONES:
+1. Evaluación médica completa
+2. Estabilización del paciente
+3. Traslado a centro médico apropiado
